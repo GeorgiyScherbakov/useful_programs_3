@@ -1,0 +1,4 @@
+    1  git add historia.txt lista_bash.zip
+    2  git commit -m "Dodanie historia.txt i lista_bash.zip"
+    3  git push
+    4  history > historia.txt
