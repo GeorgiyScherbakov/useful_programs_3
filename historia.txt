@@ -1,6 +1,9 @@
-    1  pwd
-    2  ls
-    3  mkdir -p lista_bash
-    4  cd lista_bash
-    5  pwd
+    1  nano dane.sh
+    2  chmod u+x dane.sh
+    3  ./dane.sh
+    4  cat dane.txt
+    5  cd ..
     6  history > historia.txt
+    7  mv dane pomiary czas.txt dane.sh dane.txt droga.txt eksperyment.sh notatka.txt parzyste.sh parzyste.txt rakieta.sh lista_bash/
+    8  rm -f 82.txt
+    9  history > historia.txt
