@@ -1,10 +1,11 @@
 % !TeX program = xelatex
 \documentclass[11pt,a4paper]{article}
 \usepackage[a4paper, left=25mm, right=25mm, top=22mm, bottom=22mm]{geometry}
-\usepackage{fontspec}
-\usepackage[polish, bidi=basic, provide=*]{babel}
-\babelprovide[import, onchar=ids fonts]{polish}
-\babelfont{rm}{Noto Sans}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[polish]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{mathtools}
 \usepackage{tikz}
@@ -477,7 +478,7 @@ Współrzędne biegunowe i sferyczne są tutaj sposobami opisu położenia punkt
   \draw[vecA] (O) -- (P) node[midway, above left, lbl] {$r$};
   \draw[aux] (P) -- (X) node[midway, right, lbl] {$y$};
   \draw[colVecC, line width=1.1pt] (O) -- (X) node[midway, below, lbl] {$x$};
-  \pic[draw=colAccent, angle radius=0.9cm, "$\theta$"] {angle = X--O--P};
+  \pic[draw=colAccent, angle radius=0.9cm, pic text={$\theta$}] {angle = X--O--P};
   \node[ptAccent, label={above right:$P=(x,y)=(r,\theta)$}] at (P) {};
 \end{tikzpicture}
 \caption{Rysunek 11: Porównanie współrzędnych kartezjańskich $(x,y)$ oraz biegunowych $(r,\theta)$ punktu $P$.}
@@ -911,7 +912,7 @@ otrzymujemy $\vect{M}=[0,0,10]\,\mathrm{N}\,\mathrm{m}$.
   \coordinate (F) at (2.1,2.6,0);
   \draw[vecB] (O) -- (R) node[midway, below, lbl] {$\vect{r}$};
   \draw[vecA] (R) -- (F) node[below right, lbl] {$\vect{F}$};
-  \draw[vecC] (O) -- (0,0,2.5) node[above, lbl] {$\vect{M}=\vect{r}\times\vect{F}$};
+  \draw[vecC] (O) -- (0,0,-2.5) node[below, lbl] {$\vect{M}=\vect{r}\times\vect{F}$};
   \node[pt, label={left:$O$}] at (O) {};
 \end{tikzpicture}
 \caption{Rysunek 19b: Moment siły $\vect{M}=\vect{r}\times\vect{F}$ względem punktu $O$.}
